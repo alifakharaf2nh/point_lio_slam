@@ -1,0 +1,34 @@
+/**:
+  ros__parameters:
+    odom_topic: "/aft_mapped_to_init"
+    path_topic: "/path"
+    cloud_topic: "/cloud_registered"
+    global_frame: "camera_init"
+    max_sync_offset_sec: 0.15
+    keyframe_translation_thresh: 0.3
+    keyframe_rotation_thresh_deg: 10.0
+    keyframe_leaf_size: 0.2
+    map_leaf_size: 0.15
+    prior_noise_translation: 0.1
+    prior_noise_rotation_deg: 2.0
+    odom_noise_translation: 0.2
+    odom_noise_rotation_deg: 3.0
+    loop_noise_translation: 0.08
+    loop_noise_rotation_deg: 2.0
+    loop_icp_max_correspondence_distance: 1.5
+    loop_icp_fitness_threshold: 0.35
+    loop_scan_context_threshold: 0.18
+    loop_pose_distance_threshold: 2.5
+    loop_max_correction_translation: 1.5
+    loop_exclude_recent: 30
+    loop_num_candidates: 5
+    loop_submap_radius: 3
+    loop_duplicate_match_window: 5
+    loop_duplicate_current_window: 5
+    scan_context_num_rings: 20
+    scan_context_num_sectors: 60
+    scan_context_max_radius: 80.0
+    scan_context_search_ratio: 0.1
+    pose_buffer_size: 2000
+    debug_logging: true
+    publish_rate_hz: 1
