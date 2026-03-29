@@ -1,0 +1,3 @@
+ - frontend: point_lio
+  - backend: GTSAM ISAM2
+  - loop closure: Scan Context + ICP
